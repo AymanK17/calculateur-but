@@ -1,0 +1,18 @@
+{
+  "specialite": "Exemple (coefficients fictifs)",
+  "semestre": 1,
+  "source": "Fichier d'exemple : remplace les noms et coefficients par ceux de ton IUT.",
+  "ues": [
+    {"code": "UE 1", "nom": "Compétence 1"},
+    {"code": "UE 2", "nom": "Compétence 2"},
+    {"code": "UE 3", "nom": "Compétence 3"}
+  ],
+  "evaluations": [
+    {"nom": "Ressource 1", "coefficients": {"UE 1": 12, "UE 2": 4}},
+    {"nom": "Ressource 2", "coefficients": {"UE 1": 6, "UE 3": 8}},
+    {"nom": "Ressource 3", "coefficients": {"UE 2": 10, "UE 3": 4}},
+    {"nom": "Ressource 4", "coefficients": {"UE 3": 10}},
+    {"nom": "SAÉ 1", "coefficients": {"UE 1": 20}},
+    {"nom": "SAÉ 2", "coefficients": {"UE 2": 20, "UE 3": 6}}
+  ]
+}
